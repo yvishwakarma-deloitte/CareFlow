@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+
+# Local SteadyPulse ledger (SQLite)
+backend/steadypulse.db
+backend/steadypulse.db-*
+backend/careflow.db
+backend/careflow.db-*
+*.sqlite
+*.sqlite-*
